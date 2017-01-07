@@ -5,6 +5,9 @@ Feel free to add your own
 ## Tested, Working
 
 * X1 Yoga (2016), with BIOS patch. (Tested Jan 2017)
+* T430 (Tested Jan 2017)
+* T430s (Tested Jan 2017)
+* W520 (Tested Jan 2017)
 
 ## Not working
 * IdeaPads, etc (ThinkPads only!)
