@@ -8,6 +8,7 @@ Feel free to add your own
 * T430 (Tested Jan 2017)
 * T430s (Tested Jan 2017)
 * W520 (Tested Jan 2017)
+* X230 (Tested Jan 2017)
 * X260 (Tested Apr 2016)
 
 ## Not working
