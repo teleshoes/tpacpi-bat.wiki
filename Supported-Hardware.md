@@ -7,6 +7,7 @@ Feel free to add your own
 * X1 Yoga (2016), with BIOS patch. (Tested Jan 2017)
 * T430 (Tested Jan 2017)
 * T430s (Tested Jan 2017)
+* T450 (Tested Feb 2017)
 * T460 (Tested Jan 2017)
 * T460s (Tested Jan 2017)
 * W520 (Tested Jan 2017)
