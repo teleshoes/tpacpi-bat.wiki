@@ -15,6 +15,7 @@ Feel free to add your own
 * X230 (Tested Jan 2017)
 * X260 (Tested Apr 2016)
 * X250 (Tested Feb 2017)
+* E460 (Tested Apr 2017)
 
 ## Not working
 * IdeaPads, etc (ThinkPads only!)
