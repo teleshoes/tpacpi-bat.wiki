@@ -11,6 +11,7 @@ Feel free to add your own
 * T450 (Tested Feb 2017)
 * T460 (Tested Jan 2017)
 * T460s (Tested Jan 2017)
+* T470 (Tested Apr 2017)
 * W520 (Tested Jan 2017)
 * X230 (Tested Jan 2017)
 * X260 (Tested Apr 2016)
