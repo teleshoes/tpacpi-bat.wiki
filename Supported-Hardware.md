@@ -1,4 +1,4 @@
-## User-submitted list of ThinkPads compatibile with tpacpi-bat
+## User-submitted list of ThinkPads compatible with tpacpi-bat
 
 Feel free to add your own
 
