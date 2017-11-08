@@ -22,6 +22,7 @@ Feel free to add your own
 * X260 (Tested Apr 2016)
 * X250 (Tested Feb 2017)
 * E460 (Tested Apr 2017)
+* E530 (Tested Sep 2017)
 * P50 (Tested May 2017)
 
 
