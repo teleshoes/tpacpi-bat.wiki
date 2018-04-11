@@ -10,6 +10,7 @@ Feel free to add your own
 * T430 (Tested Jan 2017)
 * T430s (Tested Jan 2017)
 * T440s (Tested Jan 2018)
+* T440p (Tested Apr 2018)
 * T450 (Tested Feb 2017)
 * T460 (Tested Jan 2017)
 * T460p (Tested Sep 2017)
