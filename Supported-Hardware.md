@@ -5,6 +5,7 @@ Feel free to add your own
 ## Tested, Working
 
 * Yoga 370 (Tested Apr 2017)
+* X1 Carbon 4th gen (2016) (Tested Sep 2018) 
 * X1 Yoga (2016), with BIOS patch. (Tested Jan 2017)
 * T420s (Tested Feb 2017)
 * T430 (Tested Jan 2017)
