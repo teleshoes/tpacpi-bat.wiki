@@ -27,6 +27,7 @@ Feel free to add your own
 * X240 (Tested Aug 2018)
 * X260 (Tested Apr 2016)
 * X250 (Tested Feb 2017)
+* X280 (Tested Oct 2018)
 * E460 (Tested Apr 2017)
 * E480 (Tested Oct 2018)
 * E530 (Tested Sep 2017)
