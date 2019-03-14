@@ -35,7 +35,7 @@ Feel free to add your own
 * E480 (Tested Oct 2018)
 * E530 (Tested Sep 2017)
 * P50 (Tested May 2017)
-
+* P72 (Tested Mar 2019)
 
 ## Not working
 * IdeaPads, etc (ThinkPads only!)
