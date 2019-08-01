@@ -22,6 +22,7 @@ Feel free to add your own
 * T470s (Tested Oct 2017)
 * T480 (Tested Jan 2019)
 * T480s (Tested Apr 2018)
+* T490 (Tested Aug 2019)
 * T580 (Tested Mar 2019)
 * W520 (Tested Jan 2017)
 * W530 (Tested May 2017)
