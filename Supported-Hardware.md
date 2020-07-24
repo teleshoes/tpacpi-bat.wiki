@@ -37,7 +37,7 @@ Feel free to add your own
 * X395 (Tested Jul 2019)
 * E450 (Tested Jan 2020)
 * E460 (Tested Apr 2017)
-* E470 (Tested Jul 2020) (with readout bug #37)
+* E470 (Tested Jul 2020) (with readout bug [#37](https://github.com/teleshoes/tpacpi-bat/issues/37))
 * E480 (Tested Oct 2018)
 * E530 (Tested Sep 2017)
 * E14 (Tested May 2020)
