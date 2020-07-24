@@ -37,10 +37,12 @@ Feel free to add your own
 * X395 (Tested Jul 2019)
 * E450 (Tested Jan 2020)
 * E460 (Tested Apr 2017)
+* E470 (Tested Jul 2020)
 * E480 (Tested Oct 2018)
 * E530 (Tested Sep 2017)
 * E14 (Tested May 2020)
 * P50 (Tested May 2017)
+* P53 (Tested Jul 2020)
 * P72 (Tested Mar 2019)
 * A275 (Tested Oct 2019)
 
