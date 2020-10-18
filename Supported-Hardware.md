@@ -46,6 +46,7 @@ Feel free to add your own
 * P53 (Tested Jul 2020)
 * P72 (Tested Mar 2019)
 * A275 (Tested Oct 2019)
+* T14 (AMD) (Tested Oct 2020)
 
 ## Not working
 * IdeaPads, etc (ThinkPads only!)
