@@ -56,6 +56,7 @@ Feel free to add your own
 * T530 2429-61U Mostly Working (tested Jan 2021)
 * ThinkPad T14s Gen 1 20UHS09V00 (AMD) 
 * Thinkpad T15 Gen 1 20S60021BM (Tested Apr 2021)
+* X13 Gen 2 AMD 20XHCTO1WW (Tested Dec 2021)
 
 ## Not working
 * IdeaPads, etc (ThinkPads only!)
