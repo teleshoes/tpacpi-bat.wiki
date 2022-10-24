@@ -5,6 +5,7 @@ Feel free to add your own
 ## Tested, Working
 
 * Yoga 370 (Tested Apr 2017)
+* X1 Carbon 1st gen (2012) (Tested Oct 2022)
 * X1 Carbon 4th gen (2016) (Tested Sep 2018) 
 * X1 Carbon 5th gen (2017) (Tested Sep 2018)
 * X1 Carbon 6th gen (2018) (Tested Nov 2018)
