@@ -45,6 +45,7 @@ Feel free to add your own
 * E495 (Tested Mar 2021)
 * E530 (Tested Sep 2017)
 * E14 (Tested May 2020)
+* P14s Gen 3 (AMD) (Tested June 2023) 
 * P50 (Tested May 2017)
 * P50s (Tested Jan 2020)
 * P51 (Tested Dec 2021)
