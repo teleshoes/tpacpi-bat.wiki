@@ -63,7 +63,7 @@ Feel free to add your own
 * Thinkpad T15 Gen 2 (Tested May 2022)
 * X13 Gen 2 AMD 20XHCTO1WW (Tested Dec 2021)
 * X13 Intel 20T3S36T02 (Tested Feb 2022)
-* T14 Gen 3 21AJS1QT00 (Tested May 2023)
+* T14 Gen 3 Intel 21AJS1QT00 (Tested May 2023)
 
 ## Not working
 * IdeaPads, etc (ThinkPads only!)
