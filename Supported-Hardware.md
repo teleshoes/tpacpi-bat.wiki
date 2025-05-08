@@ -6,6 +6,7 @@ Feel free to add your own
 
 * A275 (Tested Oct 2019)
 * E14 (Tested May 2020)
+* E16 Gen 1 Intel (Tested Apy 2025)
 * E450 (Tested Jan 2020)
 * E460 (Tested Apr 2017)
 * E470 (Tested Jul 2020) (with readout bug [#37](https://github.com/teleshoes/tpacpi-bat/issues/37))
