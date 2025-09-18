@@ -46,6 +46,7 @@ Feel free to add your own
 * T490 (Tested Aug 2019)
 * T495 (Tested May 2025)
 * T530 2429-61U Mostly Working (tested Jan 2021)
+* T570 (Tested Sep 2025)
 * T580 (Tested Mar 2019)
 * T590 (Tested Oct 2022)
 * W520 (Tested Jan 2017)
