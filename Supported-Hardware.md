@@ -13,6 +13,7 @@ Feel free to add your own
 * E480 (Tested Oct 2018)
 * E495 (Tested Mar 2021)
 * E530 (Tested Sep 2017)
+* L480 (Tested Sep 2026)
 * L13 Gen 1 20R3 (Intel) (Tested Apr 2024)
 * L14 Gen 1 20U5 (AMD) (Tested Jan 2021)
 * L14 Gen 4 21H6 (AMD Ryzen 5) Working (Tested July 2023)
